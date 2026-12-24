@@ -69,7 +69,7 @@ form label{font-weight:600;margin-top:10px}
 #formMessage{margin-top:10px;font-weight:600}
 
 footer{
-    background:#fff;
+    background:#2d5336;
     padding:40px 0;
     border-top:1px solid #eee;
     margin-top:40px;
@@ -77,6 +77,6 @@ footer{
 footer .copyright{
     text-align:center;
     margin-top:20px;
-    color:#666;
+    color:#b4b3b3;
     font-size:.9rem;
 }
